@@ -1,5 +1,6 @@
 ### The hardware requirements:
-* Raspberry Pi, second generation or newer
+* Raspberry Pi, second generation model or newer
+* Wi-Fi adapter if not included/integrated in the Raspberry Pi
 * Doorbell or a push switch/button that can be connected to the Pi
 * Webcam, preferably with a built in microphone.
 * If not in the webcam, a microphone and soundcard for Raspberry Pi
