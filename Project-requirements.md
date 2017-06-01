@@ -1,3 +1,10 @@
-The hardware requirements:
+### The hardware requirements:
+* Raspberry Pi, second generation or newer
+* Doorbell or a push switch/button that can be connected to the Pi
+* Webcam, preferably with a built in microphone.
+* If not in the webcam, a microphone and soundcard for Raspberry Pi
 
-The software requirements:
+### The software requirements:
+* Python
+* Linphone and linphone user
+* Compatible operating system (Linux, Windows 10, Android, iOS)
