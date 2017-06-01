@@ -10,4 +10,6 @@
 * Linphone and linphone user
 * Compatible operating system (Linux, Windows 10, Android, iOS)
 
-Some experience in programming and python is also helpful but not required.
+
+
+Some experience in programming and with Python is also helpful but not required.
